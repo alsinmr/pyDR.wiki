@@ -1,0 +1,1 @@
+Description of the Sensitivity parent class
