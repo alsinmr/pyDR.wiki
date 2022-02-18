@@ -7,3 +7,16 @@ The key idea of detector analysis is that NMR relaxation rate constants and MD-d
 [[Data|Data]] <br/>
 [[Sens|Sens]] ([[NMR|NMR]],[[MD|MD]])<br/>
 [[Detect|Detect]]<br/>
+
+Detectors are also powerful for allowing quantitative comparison between experimental and simulated methods and for comparing results of different analysis (see below). Therefore, we organize data into projects, which in turn provide tools for comparing and creating comparable data.
+
+[[Projects|Projects]] <br/>
+
+To help non-expert python users, we also provide a graphical user interface (GUI) to guide users through the steps of analyzing experimental and simulated data with detectors.
+
+[[GUI|GUI]] <br/>
+
+Finally, we provide advanced methods of analyzing molecular dynamics trajectories to more easily interpret the total motion in the MD or experiment as the product of many individual motions. We implement iRED ([Smith et al.](https://doi.org/10.1002/anie.201901929),[Prompers,Bruschweiler](https://doi.org/10.1021/ja012750u)) for timescale-specific correlation analysis of MD trajectories and ROMANCE  analysis for separating the total motion into components via frames.
+
+[[iRED|iRED]] <br/>
+[[ROMANCE|ROMANCE]]<br/>
