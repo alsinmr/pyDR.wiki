@@ -21,9 +21,9 @@ A. A. Smith, M. Ernst. B. H. Meier, F. Ferrage. <br/>
 [https://doi.org/10.1063/1.5111081](https://doi.org/10.1063/1.5111081)
 
 **Interpreting NMR dynamic parameters via the separation of reorientational motion in MD simulation.**<br/>
-arXiv.org.(accepted to J. Mag. Reson.) 2021<br/>
+J. Magn. Reson. Open, 2022, 10-11, 100045 2022<br/>
 A. A. Smith<br/>
-[https://arxiv.org/abs/2111.09224](https://arxiv.org/abs/2111.09224)<br/>
+[https://doi.org/10.1016/j.jmro.2022.100045](https://doi.org/10.1016/j.jmro.2022.100045)<br/>
 
 ## Applications
 **A method to construct the dynamic landscape of a bio-membrane with experiment and simulation.**<br/>
